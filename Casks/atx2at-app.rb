@@ -1,6 +1,6 @@
 cask "atx2at-app" do
-  version "0.1"
-  sha256 "c2b15c6a294614587bb3cdf7d22c58ab716e7e6923ed30a7a5f8a893be925232"
+  version "0.2"
+  sha256 "dc61fbd3e7e731a401ab51439556bd605611af2f6f90aee79201fab1ac25bd96"
 
   url "https://github.com/mirekp/ATX2AT-mac/releases/download/v#{version}/ATX2AT-#{version}.zip"
   name "ATX2AT Smart Converter"

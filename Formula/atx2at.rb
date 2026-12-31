@@ -1,9 +1,9 @@
 class Atx2at < Formula
   desc "Command-line tool for the ATX2AT Smart Converter"
   homepage "https://github.com/mirekp/ATX2AT-mac"
-  url "https://github.com/mirekp/ATX2AT-mac/releases/download/v0.1/atx2at-cli-0.1.zip"
-  version "0.1"
-  sha256 "e627b05e5430c14f5e09a2e517b3b72f7135a312d7593ad90901693881dec4cf"
+  url "https://github.com/mirekp/ATX2AT-mac/releases/download/v0.2/atx2at-cli-0.2.zip"
+  version "0.2"
+  sha256 "a2bfb1f92036bb52f54e164f824304185c13abde94380805b7ae8e099e87b0a9"
   license all_of: ["MIT", "GPL-3.0-only"] # GPL: the converter firmware
 
   depends_on "avrdude"
