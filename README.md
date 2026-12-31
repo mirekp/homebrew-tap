@@ -1,20 +1,6 @@
-# Mirekp Tap
+# mirekp/homebrew-tap
 
-## How do I install packages?
+Homebrew packages for [ATX2AT for Mac](https://github.com/mirekp/ATX2AT-mac):
 
-`brew install mirekp/tap/<package>`
-
-You can also run `brew tap mirekp/tap` and then install by name.
-If a formula and a cask share a name, use `brew install --cask` to select the cask.
-
-Or, in a `brew bundle` `Brewfile`:
-
-```ruby
-tap "mirekp/tap"
-brew "<formula>"
-cask "<cask>"
-```
-
-## Documentation
-
-`brew help`, `man brew` or check [Homebrew's documentation](https://docs.brew.sh).
+    brew install --cask mirekp/tap/atx2at-app   # Mac app
+    brew install mirekp/tap/atx2at              # command line tool
